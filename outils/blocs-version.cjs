@@ -19,8 +19,8 @@ const mo = (o, L) => {
 };
 const enLigne = (t) => esc(t).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/`([^`]+)`/g, "<code>$1</code>");
 const T = {
-    fr: { version: "Version", date: "Publiée le", taille: "Taille", sha: "Empreinte SHA-256", copier: "Copier", nouveautes: "Nouveautés de la version", actuelle: "actuelle", vide: "Les informations de version seront affichées après la prochaine publication.", videH: "L'historique sera affiché après la prochaine publication." },
-    ar: { version: "الإصدار", date: "تاريخ النشر", taille: "الحجم", sha: "البصمة SHA-256", copier: "نسخ", nouveautes: "مستجدات الإصدار", actuelle: "الحالي", vide: "ستظهر معلومات الإصدار بعد النشر القادم.", videH: "سيظهر سجل الإصدارات بعد النشر القادم." },
+    fr: { version: "Version", date: "Publiée le", taille: "Taille", sha: "Empreinte SHA-256", copier: "Copier", nouveautes: "Nouveautés de la version", actuelle: "actuelle", maj: "Mise à jour", obligatoire: "Obligatoire", badgeObligatoire: "obligatoire", vide: "Les informations de version seront affichées après la prochaine publication.", videH: "L'historique sera affiché après la prochaine publication." },
+    ar: { version: "الإصدار", date: "تاريخ النشر", taille: "الحجم", sha: "البصمة SHA-256", copier: "نسخ", nouveautes: "مستجدات الإصدار", actuelle: "الحالي", maj: "التحديث", obligatoire: "إلزامي", badgeObligatoire: "إلزامي", vide: "ستظهر معلومات الإصدار بعد النشر القادم.", videH: "سيظهر سجل الإصدارات بعد النشر القادم." },
 };
 
 // Notes de version (Markdown simple du CHANGELOG, en français) → HTML. La partie « Pour le support » n'est jamais publiée.
@@ -47,7 +47,8 @@ function blocVersion(v, L = "fr") {
     return `<dl class="fiche-version">
   <div><dt>${t.version}</dt><dd>${esc(v.version)}</dd></div>
   <div><dt>${t.date}</dt><dd>${date(v.date)}</dd></div>
-  <div><dt>${t.taille}</dt><dd>${mo(v.taille, L)}</dd></div>
+  <div><dt>${t.taille}</dt><dd>${mo(v.taille, L)}</dd></div>${v.obligatoire === true ? `
+  <div><dt>${t.maj}</dt><dd>${t.obligatoire}</dd></div>` : ""}
   <div class="large"><dt>${t.sha}</dt><dd class="empreinte"><code id="empreinte" dir="ltr">${esc(v.sha256)}</code>
     <button type="button" class="copier" data-copier="empreinte" hidden>${t.copier}</button></dd></div>
 </dl>
@@ -70,7 +71,7 @@ function blocHistorique(h, L = "fr") {
     if (!liste.length) return `<p class="note-discrete">${t.videH}</p>`;
     return liste.map((v, i) => `
 <article class="version${i === 0 ? " derniere" : ""}" id="v${esc(v.version)}">
-  <header><h2>${t.version} ${esc(v.version)}${i === 0 ? ` <span class="badge">${t.actuelle}</span>` : ""}</h2>
+  <header><h2>${t.version} ${esc(v.version)}${i === 0 ? ` <span class="badge">${t.actuelle}</span>` : ""}${v.obligatoire === true ? ` <span class="badge">${t.badgeObligatoire}</span>` : ""}</h2>
     <p class="meta">${date(v.date)}${v.taille ? ` · ${mo(v.taille, L)}` : ""}${v.page ? ` · <a href="${esc(v.page)}" rel="noopener">GitHub</a>` : ""}</p></header>
   ${notes(v.notes, L)}
   ${v.sha256 ? `<p class="sha">SHA-256 : <code dir="ltr">${esc(v.sha256)}</code></p>` : ""}
