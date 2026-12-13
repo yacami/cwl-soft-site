@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-13T11:40:32.481Z",
+  "date": "2026-12-13T14:28:35.666Z",
   "fichiers": [
     {
       "nom": "EL-HAKIM-PRO-Demarrage-Rapide.pdf",
-      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.0/EL-HAKIM-PRO-Demarrage-Rapide.pdf",
+      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.1/EL-HAKIM-PRO-Demarrage-Rapide.pdf",
       "sha256": "1ef0c2b39542186fe297857da21b1bd365fe5bea8a8b6aeb5ac705ecf77ea43a",
       "taille": 240156,
       "destination": "guides/Démarrage rapide.pdf",
@@ -12,7 +12,7 @@
     },
     {
       "nom": "EL-HAKIM-PRO-Guide-Installation.pdf",
-      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.0/EL-HAKIM-PRO-Guide-Installation.pdf",
+      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.1/EL-HAKIM-PRO-Guide-Installation.pdf",
       "sha256": "f8ad694f0a209265300401a4f963bf617acf9bc3f07d9372dfc62f0b278cc4fe",
       "taille": 1729791,
       "destination": "guides/Guide d'installation et de configuration.pdf",
@@ -21,7 +21,7 @@
     },
     {
       "nom": "EL-HAKIM-PRO-Guide-Utilisation.pdf",
-      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.0/EL-HAKIM-PRO-Guide-Utilisation.pdf",
+      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.1/EL-HAKIM-PRO-Guide-Utilisation.pdf",
       "sha256": "03c2770f3c16be3c19aee7289b9f43fde148441e8855bddac60113af274b0686",
       "taille": 4657622,
       "destination": "guides/Guide d'utilisation.pdf",
@@ -30,7 +30,7 @@
     },
     {
       "nom": "guide-courbes-de-croissance.docx",
-      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.0/guide-courbes-de-croissance.docx",
+      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.1/guide-courbes-de-croissance.docx",
       "sha256": "4f6bac90f5561863187fe2168301c2d6fc07a8de095c6cbac308bde80bc4e9ff",
       "taille": 23491,
       "destination": "guide-courbes-de-croissance.docx",
@@ -39,7 +39,7 @@
     },
     {
       "nom": "logos-specialites.rar",
-      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.0/logos-specialites.rar",
+      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.1/logos-specialites.rar",
       "sha256": "6b170d024b91f32ff98847d2d16bdcb9d182f89f01ece228a993b23dd61acf44",
       "taille": 4520188,
       "destination": "logos-specialites.rar",
@@ -48,7 +48,7 @@
     },
     {
       "nom": "nomenclature-medicaments-juin-2026.xlsx",
-      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.0/nomenclature-medicaments-juin-2026.xlsx",
+      "url": "https://github.com/yacami/el-hakim-pro-releases/releases/download/v1.5.1/nomenclature-medicaments-juin-2026.xlsx",
       "sha256": "44e69a29df6bfe25632ca55d985605b259683f42badabbddeef9b2a8e3c78228",
       "taille": 1453516,
       "destination": "nomenclature-medicaments-juin-2026.xlsx",
